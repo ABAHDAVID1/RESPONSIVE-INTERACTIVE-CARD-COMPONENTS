@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frontend Mentor || INTERACTIVE CARD COMPONENT</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.png">
+</head>
+<body>
+<div class="colorBackground">
+<div class="frontCard">
+<div class="circleContainer">
+<button class="bigCircle"></button>
+<button class="smallCircle"></button>
+</div>
+
+<p id="cardNumber">0000 0000 0000 0000</p>
+<div class="nameExpiryDate">
+<h4 id="cardName">Name Here....</h4>
+
+<div class="expiryDate">
+<h4 id="expiryMonth">00/</h4>
+<h4 id="expiryYear">00</h4>
+</div>
+</div>
+</div>
+
+<div class="backCard">
+<h4 id="cvcNumber">000</h4>
+</div>
+
+</div>
+
+<div class="candidateCredential">
+<div id="cardDetails">
+<div class="nameContainer">
+<h5>CARDHOLDER NAME</h5>
+<input type="text" id="inputCardName" placeholder="e.g. Jane Appleaseed">
+<h6 id="errorCardName">Can't be blank</h6>
+</div>
+
+<div class="numberContainer">
+<h5>CARD NUMBER</h5>
+<input type="text" id="inputCardNumber" placeholder="e.g. 1234 5678 9123 0000">
+<h6 id="errorCardNumber">Can't be blank</h6>
+</div>
+
+<div class="expiry-Cvc-Container">
+<div class="expiryDateContainer">
+<h5>EXP. DATE (MM/YY)</h5>
+<input type="number" id="inputMonth" placeholder="MM" maxlength="2">
+<input type="number" id="inputYear" placeholder="YY">
+<h6 id="errorDate">Can't be blank</h6>
+</div>
+
+<div class="cvcContainer">
+<h5>CVC</h5>
+<input type="number" id="inputCvc" placeholder="e.g. 123">
+<h6 id="errorCvc">Can't be blank</h6>
+</div>
+</div>
+<button id="firstConfirmBtn">Confirm</button>
+</div>
+
+<div id="successMessage">
+<img src="iconComplete.svg" width="80px">
+<h1>THANK YOU!</h1>
+<p>We've added your card details</p>
+
+<button id="nextConfirmBtn">Confirm</button>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

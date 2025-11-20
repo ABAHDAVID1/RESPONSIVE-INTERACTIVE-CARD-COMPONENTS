@@ -1,0 +1,334 @@
+*{
+box-sizing: border-box;
+padding: 0;
+margin: 0;
+font-family: arial;
+}
+
+body{
+width: 100%;
+height: 100dvh;
+display: flex;
+justify-content: center;
+background-color: hsl(0, 100%, 100%);
+align-items: center;
+}
+
+.colorBackground{
+width: 400px;
+border: 1px solid green;
+height: 639px;
+background-image: url('desktopBackground.png');
+background-repeat: no-repeat;
+background-size: cover;
+position: relative;
+}
+
+.frontCard{
+width: 400px;
+position: absolute;
+height: 225px;
+background-image: url('frontCard.png');
+background-repeat: no-repeat;
+background-size: contain;
+left: 120px;
+top: 90px;
+padding: 20px;
+}
+
+.backCard{
+width: 400px;
+position: absolute;
+height: 220px;
+background-image: url('backCard.png');
+background-repeat: no-repeat;
+background-size: contain;
+left: 200px;
+top: 330px;
+color: white;
+box-shadow: 4px 5px 10px black;
+}
+
+#cvcNumber{
+margin-top: 100px;
+margin-left: 325px;
+}
+
+.bigCircle{
+width: 40px;
+height: 40px;
+border-radius: 50%;
+background-color: white;
+border: 0;
+}
+
+.smallCircle{
+width: 20px;
+height: 20px;
+background-color: transparent;
+border-radius: 50%;
+valign: center;
+border: 1px solid white;
+}
+
+.circleContainer{
+width: 100%;
+gap: 10px;
+height: 50px;
+display: flex;
+margin-bottom: 50px;
+align-items: center;
+}
+
+#cardNumber{
+color: white;
+font-size: 1.6rem;
+font-weight: bold;
+letter-spacing: 5px;
+margin-bottom: 15px;
+}
+
+.nameExpiryDate{
+width: 100%;
+color: white;
+height: 35px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.expiryDate{
+display: flex;
+}
+
+.candidateCredential{
+width: 1000px;
+height: 639px;
+display: flex;
+justify-content: center;
+align-items: center;
+border: 1px solid red;
+}
+
+#cardDetails{
+width: 400px;
+height: 330px;
+}
+
+#successMessage{
+width: 400px;
+text-align: center;
+display: none;
+padding: 10px;
+height: 400px;
+}
+
+#successMessage h1{
+margin-top: 20px;
+margin-bottom: 30px;
+}
+
+#successMessage p{
+margin-bottom: 35px;
+color: hsl(212, 12%, 71%);
+}
+
+.nameContainer,
+.numberContainer{
+width: 100%;
+margin-bottom: 10px;
+height: 85px;
+}
+
+.expiry-Cvc-Container{
+width: 100%;
+margin-bottom: 10px;
+height: 90px;
+display: flex;
+gap: 15px;
+align-items: center;
+}
+
+.cvcContainer{
+width: 220px;
+height: 85px;
+}
+
+.nameContainer h5,
+.numberContainer h5,
+.expiryDateContainer h5,
+.cvcContainer h5{
+margin-bottom: 5px;
+}
+
+#inputCardName,
+#inputCardNumber,
+#inputCvc{
+width: 100%;
+height: 45px;
+padding: 10px;
+border: 1px solid black;
+border-radius: 5px;
+}
+
+#inputMonth,
+#inputYear{
+width: 75px;
+border: 1px solid black;
+margin-right: 5px;
+border-radius: 5px;
+height: 45px;
+padding: 5px;
+}
+
+#errorCardName,
+#errorCardNumber,
+#errorDate,
+#errorCvc{
+color: hsl(0, 100%, 66%);
+display: none;
+margin-top: 5px;
+}
+
+.expiryDateContainer{
+width: 170px;
+height: 90px;
+}
+
+#firstConfirmBtn,
+#nextConfirmBtn{
+width: 100%;
+height: 45px;
+border: 0;
+border-radius: 8px;
+color: white;
+background-color: hsl(278, 68%, 11%);
+cursor: pointer;
+}
+
+@media (max-width: 780px){
+body{
+flex-direction: column;
+
+}
+
+.colorBackground{
+width: 100%;
+height: 350px;
+background-image: url('mobileBackround.png');
+}
+
+.frontCard{
+width: 310px;
+height: 220px;
+left: 20px;
+z-index: 1;
+top: 130px;
+}
+
+.backCard{
+width: 310px;
+height: 220px;
+left: 50px;
+top: 35px;
+color: white;
+box-shadow: none;
+}
+
+#cvcNumber{
+margin-top: 75px;
+margin-left: 240px;
+}
+
+.circleContainer{
+margin-bottom: 25px;
+}
+
+.bigCircle{
+width: 30px;
+height: 30px;
+border-radius: 50%;
+}
+
+.smallCircle{
+width: 15px;
+height: 15px;
+border-radius: 50%;
+}
+
+#cardNumber{
+color: white;
+font-size: 1.1rem;
+font-weight: bold;
+letter-spacing: 5px;
+margin-bottom: 15px;
+}
+
+.candidateCredential{
+margin-top: 10px;
+width: 100%;
+height: 510px;
+border: none;
+}
+
+#cardDetails{
+padding: 20px;
+width: 100%;
+height: 330px;
+}
+
+#successMessage{
+width: 100%;
+padding-left: 20px;
+padding-top: 80px;
+padding-right: 20px;
+height: 400px;
+}
+
+#successMessage h1{
+margin-top: 20px;
+margin-bottom: 10px;
+}
+
+.nameContainer,
+.numberContainer{
+margin-bottom: 7px;
+}
+
+.expiry-Cvc-Container{
+gap: 0px;
+}
+
+.cvcContainer{
+width: 170px;
+height: 85px;
+}
+
+.nameContainer h5,
+.numberContainer h5,
+.expiryDateContainer h5,
+.cvcContainer h5{
+margin-bottom: 5px;
+}
+
+#inputMonth,
+#inputYear{
+width: 65px;
+padding: 10px;
+}
+
+#errorCardName,
+#errorCardNumber,
+#errorDate,
+#errorCvc{
+color: hsl(0, 100%, 66%);
+display: none;
+margin-top: 5px;
+}
+
+.expiryDateContainer{
+width: 170px;
+height: 90px;
+}
+
+}
